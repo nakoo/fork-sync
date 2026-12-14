@@ -87,6 +87,10 @@ jobs:
             branch: "develop"
             source: "Riey/kime"
 
+          - repo: "nakoo/iDroid"
+            branch: "main"
+            source: "tiann/iDroid"
+
     steps:
       - name: Verify SYNC_PAT exists
         env:
